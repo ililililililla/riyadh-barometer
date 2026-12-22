@@ -1,0 +1,33 @@
+RIYADH BAROMETER: desktop watch widget for Mac
+=============================================
+
+1. Install Übersicht (free): https://tracesof.net/uebersicht/
+   Unzip it, move Übersicht.app into your Applications folder, then open it.
+   If macOS says it cannot be opened, right-click the app → Open → Open (only the first time).
+   A small icon appears in the menu bar (there is no window).
+
+2. Menu-bar icon → "Open Widgets Folder".
+   Copy the folder  riyadh-barometer.widget  into it.
+   (You can delete GettingStarted.jsx there; it is Übersicht's example widget.)
+
+3. Menu-bar icon → Preferences → tick "Enable interaction".
+   Without this, clicks on the watch are ignored.
+
+4. The watch appears in the centre of your desktop within a few seconds.
+   Click it to open the signals tab; click again to close.
+   Click and hold, then drag, to move it anywhere on the screen; it stays where you drop it.
+
+How to read it
+- The blued hands show the current time.
+- The red hand is the Riyadh opening barometer: red = WAIT, yellow = PREPARE (hub, carriers, licence), green = OPEN.
+- Live version: the signals are re-checked automatically every 3 days; the widget picks up the new
+  results by itself. When something changes, the needle moves, a dot appears on the watch and you get
+  a notification.
+- Offline version: it shows the snapshot in data.json. To update it, replace data.json with a newer one.
+
+Customise (optional): open riyadh-barometer.widget/index.jsx in any text editor and change
+   SIZE      (width in pixels, e.g. 220 or 360)
+   POSITION  (e.g. "right: 60px; bottom: 60px;")
+   NOTIFY    (false = no notifications)
+then save. The widget reloads automatically.
+

@@ -1,0 +1,146 @@
+{
+  "checked": "2026-12-10",
+  "signals": [
+    {
+      "id": "security",
+      "name": "No successful strike on Riyadh for 6 months + Saudi–Houthi truce",
+      "status": "not_met",
+      "evidence": "On December 9, 2026, a Houthi strike damaged the Kingdom Tower in Riyadh, injuring at least 13 people. No ceasefire or truce is currently in effect between Saudi Arabia and the Houthis after the previous truce unraveled in July 2026.",
+      "source": "https://www.bbc.com/news/articles/cr782q4gv2glo"
+    },
+    {
+      "id": "hormuz",
+      "name": "Hormuz traffic ≥ 80% of 2025 for 90 days (IMF PortWatch)",
+      "status": "not_met",
+      "evidence": "On December 6, 2026, 2 commercial vessels transited the Strait of Hormuz, representing about 2% of typical volume compared to the December 2025 daily average of 55.5 transits.",
+      "source": "https://education.nationalgeographic.org/resource/strait"
+    },
+    {
+      "id": "flights",
+      "name": "SWISS/Lufthansa back at Riyadh ≥ 3 months; UK/Swiss travel advice eased",
+      "status": "not_met",
+      "evidence": "As of December 10, 2026, neither SWISS nor Lufthansa is operating scheduled flights to Riyadh, as Lufthansa Group suspensions remain in effect through January 7, 2027. The UK FCDO advises against all travel within 10km of the Yemen border and all but essential travel to the rest of Saudi Arabia.",
+      "source": "https://business.lufthansagroup.com/ng/en/program/experts/news/lufthansa-group-suspends-flights-to-saudi-arabia"
+    },
+    {
+      "id": "carriers",
+      "name": "Carriers: no suspension for 6 months; DHL war surcharge removed",
+      "status": "not_met",
+      "evidence": "As of December 10, 2026, DHL maintains an elevated risk surcharge for shipments to Saudi Arabia, and carrier shipping suspensions remain active following the last recorded suspension on November 30, 2026.",
+      "source": "https://www.fishisfast.com/en/kb/updates/new/me_disruption"
+    },
+    {
+      "id": "insurance",
+      "name": "Insurers will quote war cover for stock and business interruption",
+      "status": "partial",
+      "evidence": "As of 2026, standalone political violence and war-risk insurance for property, stock, and business interruption in Saudi Arabia is offered under limited conditions, as standard property policies exclude war perils and recent regional attacks have driven up premiums. Market updates from November 2026 indicate that companies must seek specialized standalone cover from markets such as Lloyd's, while Gulf war insurance capacity has dropped sharply.",
+      "source": "https://zedthree.io/guides/political-violence-insurance"
+    },
+    {
+      "id": "peers",
+      "name": "Luxury peers back in Riyadh: ≥ 3 of 8 (Cartier, VCA, Rolex, Omega, LV, Dior, Hermès, Chanel) open ≥ 60 days",
+      "status": "unknown",
+      "evidence": "Checked 10 Dec 2026: no dated news says whether these brands' Riyadh boutiques are open or closed.",
+      "source": ""
+    }
+  ],
+  "redflags": [
+    {
+      "name": "Any strike on a commercial district",
+      "status": "active",
+      "evidence": "On December 9, 2026, a Houthi strike damaged the Kingdom Tower in Riyadh, injuring at least 13 people. No ceasefire or truce is currently in effect between Saudi Arabia and the Houthis after the previous truce unraveled in July 2026.",
+      "source": "https://www.bbc.com/news/articles/cr782q4gv2glo"
+    },
+    {
+      "name": "Airport closed > 7 days",
+      "status": "clear",
+      "evidence": "As of December 10, 2026, none of the three airports are closed; King Khalid International Airport in Riyadh has been partially reopened since October 23, 2026, while Jeddah and Dammam airports remain operational despite ongoing flight suspensions by several international airlines.",
+      "source": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-2-2026"
+    },
+    {
+      "name": "Carriers suspend again",
+      "status": "active",
+      "evidence": "As of December 10, 2026, DHL maintains an elevated risk surcharge for shipments to Saudi Arabia, and carrier shipping suspensions remain active following the last recorded suspension on November 30, 2026.",
+      "source": "https://www.fishisfast.com/en/kb/updates/new/me_disruption"
+    }
+  ],
+  "facts": {
+    "security": {
+      "last_riyadh_strike_date": "2026-12-09",
+      "last_commercial_district_strike_date": "2026-12-09",
+      "truce_in_effect": false,
+      "sources": [
+        "https://www.bbc.com/news/articles/cr782q4gv2glo",
+        "https://www.facebook.com/ArabNews/posts/the-recent-houthi-missile-strikes-on-civilian-infrastructure-in-riyadh-which-inj/1608631111301897",
+        "https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
+        "https://www.latintimes.com/houthis-saudi-arabia-seven-point-ceasefire-plan-602006"
+      ],
+      "checked": "2026-12-10",
+      "summary": "On December 9, 2026, a Houthi strike damaged the Kingdom Tower in Riyadh, injuring at least 13 people. No ceasefire or truce is currently in effect between Saudi Arabia and the Houthis after the previous truce unraveled in July 2026."
+    },
+    "carriers": {
+      "dhl_risk_surcharge_active": true,
+      "any_carrier_suspension_now": true,
+      "last_suspension_date": "2026-11-30",
+      "sources": [
+        "https://www.fishisfast.com/en/kb/updates/new/me_disruption",
+        "https://www.dhl.com/sa-en/home/express/products-and-solutions/products-and-services-overview/surcharges/demand-surcharge.html"
+      ],
+      "checked": "2026-12-10",
+      "summary": "As of December 10, 2026, DHL maintains an elevated risk surcharge for shipments to Saudi Arabia, and carrier shipping suspensions remain active following the last recorded suspension on November 30, 2026."
+    },
+    "flights": {
+      "swiss_operating": false,
+      "lufthansa_operating": false,
+      "uk_advises_against_travel": true,
+      "sources": [
+        "https://business.lufthansagroup.com/ng/en/program/experts/news/lufthansa-group-suspends-flights-to-saudi-arabia",
+        "https://www.airhelp.com/en-int/flight-disruptions/british-airways-riyadh-saudi-flight-suspensions-20112026",
+        "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
+      ],
+      "checked": "2026-12-10",
+      "summary": "As of December 10, 2026, neither SWISS nor Lufthansa is operating scheduled flights to Riyadh, as Lufthansa Group suspensions remain in effect through January 7, 2027. The UK FCDO advises against all travel within 10km of the Yemen border and all but essential travel to the rest of Saudi Arabia."
+    },
+    "hormuz": {
+      "summary": "On December 6, 2026, 2 commercial vessels transited the Strait of Hormuz, representing about 2% of typical volume compared to the December 2025 daily average of 55.5 transits.",
+      "sources": [
+        "https://education.nationalgeographic.org/resource/strait",
+        "https://geographypin.com/what-is-a-strait"
+      ],
+      "checked": "2026-12-10",
+      "latest_daily_transits": 2,
+      "latest_date": "2026-12-06",
+      "baseline_2025_daily_transits": 55.5
+    },
+    "insurance": {
+      "cover_available": "limited",
+      "summary": "As of 2026, standalone political violence and war-risk insurance for property, stock, and business interruption in Saudi Arabia is offered under limited conditions, as standard property policies exclude war perils and recent regional attacks have driven up premiums. Market updates from November 2026 indicate that companies must seek specialized standalone cover from markets such as Lloyd's, while Gulf war insurance capacity has dropped sharply.",
+      "sources": [
+        "https://zedthree.io/guides/political-violence-insurance",
+        "https://saudimergersacquisitions.com/insights/articles/insuring-against-strikes-saudi-political-risk-insurance-ma-after-the-2026-attacks",
+        "https://saudiconstructionconsulting.com/insights/articles/covered-or-exposed-political-violence-insurance-for-construction-in-saudi-arabia-after-the-october-riyadh-airport-strike"
+      ],
+      "checked": "2026-12-10"
+    },
+    "airport": {
+      "closed_now": false,
+      "summary": "As of December 10, 2026, none of the three airports are closed; King Khalid International Airport in Riyadh has been partially reopened since October 23, 2026, while Jeddah and Dammam airports remain operational despite ongoing flight suspensions by several international airlines.",
+      "sources": [
+        "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-2-2026",
+        "https://avi-go.com/news/articles/26666d222f4209b5907439d7badfa992"
+      ],
+      "checked": "2026-12-10",
+      "closed_over_7_days_last_30": false
+    },
+    "peers": {
+      "brands": {},
+      "summary": "As of 2026-12-10, the provided material does not contain dated reporting establishing the open or closed status of boutiques in Riyadh for any of the specified luxury brands.",
+      "sources": [
+        "https://www.newsweek.com/saudi-arabias-landmark-kingdom-tower-hit-in-strike-12807300",
+        "https://www.businessoffashion.com/news/global-markets/riyadh-fashion-week-2026-postponed/"
+      ],
+      "checked": "2026-12-10"
+    }
+  },
+  "updated_by": "auto (gemini-3.5-flash): 1/1 topics answered (peers only)"
+}

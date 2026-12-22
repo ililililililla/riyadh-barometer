@@ -1,0 +1,39 @@
+name: Update Riyadh barometer
+
+on:
+  schedule:
+    - cron: "0 5 */3 * *"     # every 3 days at 05:00 UTC (06:00 Swiss winter time, 07:00 summer)
+  workflow_dispatch:           # "Run workflow" button for a manual check
+    inputs:
+      topics:
+        description: "Only these topics, comma-separated (e.g. peers). Empty = all."
+        required: false
+        default: ""
+
+permissions:
+  contents: write              # lets the job save data.json back to this repository
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check the news and update data.json
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          ONLY_TOPICS: ${{ inputs.topics }}
+        run: python update.py
+      - name: Save data.json
+        run: |
+          if git diff --quiet data.json; then echo "no change"; exit 0; fi
+          git config user.name "barometer-bot"
+          git config user.email "barometer-bot@users.noreply.github.com"
+          git add data.json
+          git commit -m "Barometer check $(date -u +%F)"
+          git push
