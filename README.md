@@ -2,6 +2,8 @@
 
 ![The widget on a Mac desktop](docs/widget.png)
 
+**[Watch the 40-second film (1080p)](https://github.com/ililililililla/riyadh-barometer/releases/download/v1.0/Riyadh_Barometer_Film_1080p.mp4)**
+
 **The idea.** Furlan Marri, an independent Geneva watchmaker, was weighing a boutique in Riyadh while the
 region's security situation kept changing. A report would be out of date within weeks, and nobody reads a
 dashboard every morning. So, in an Albert School project with Furlan Marri, we turned the decision into the object
